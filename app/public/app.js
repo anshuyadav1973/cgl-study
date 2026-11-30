@@ -83,7 +83,6 @@ class BlackholeApp {
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         this.closeFounderModal();
-        this.closeLeaderboardModal();
       }
     });
   }
@@ -3011,86 +3010,6 @@ class BlackholeApp {
 
   closeExamInstructionsModal() {
     const modal = document.getElementById('examInstructionsModal');
-    if (modal) modal.style.display = 'none';
-  }
-
-  async openLeaderboardModal() {
-    const modal = document.getElementById('leaderboardModal');
-    const tbody = document.getElementById('leaderboardTableBody');
-    const subtitle = document.getElementById('leaderboardSubtitle');
-    if (!modal || !tbody) return;
-
-    modal.style.display = 'flex';
-    tbody.innerHTML = `
-      <tr>
-        <td colspan="6" style="text-align:center; padding:30px; color:#64748b;">
-          <div style="font-size:24px; margin-bottom:8px;">⏳</div>
-          Loading live rankings from database...
-        </td>
-      </tr>
-    `;
-
-    try {
-      const res = await fetch('/api/leaderboard', {
-        headers: this.getAuthHeaders()
-      });
-      const data = await res.json();
-
-      if (!Array.isArray(data) || data.length === 0) {
-        if (subtitle) {
-          subtitle.innerText = 'Live performance rankings based on verified student test submissions';
-        }
-        tbody.innerHTML = `
-          <tr>
-            <td colspan="6" style="text-align:center; padding:40px 20px; color:#64748b;">
-              <div style="font-size:32px; margin-bottom:12px;">🎯</div>
-              <strong style="display:block; font-size:15px; color:#1e293b; margin-bottom:6px;">No Test Submissions Yet</strong>
-              <span>Be the first aspirant to complete a mock test and claim AIR Rank #1!</span>
-            </td>
-          </tr>
-        `;
-        return;
-      }
-
-      if (subtitle) {
-        subtitle.innerText = `Live performance rankings based on ${data.length} verified candidate attempt${data.length > 1 ? 's' : ''}`;
-      }
-
-      tbody.innerHTML = data.map(item => {
-        let medal = '';
-        if (item.rank === 1) medal = '🥇 <span class="rank-badge rank-gold">#1</span>';
-        else if (item.rank === 2) medal = '🥈 <span class="rank-badge rank-silver">#2</span>';
-        else if (item.rank === 3) medal = '🥉 <span class="rank-badge rank-bronze">#3</span>';
-        else medal = `<span class="rank-badge" style="color:#64748b; font-weight:700;">#${item.rank}</span>`;
-
-        const youTag = item.isYou ? ' <span style="background:var(--tb-teal); color:#fff; font-size:10px; font-weight:700; padding:2px 6px; border-radius:4px; margin-left:4px;">YOU</span>' : '';
-        const rowBg = item.isYou ? 'background:rgba(13, 148, 136, 0.08);' : '';
-
-        return `
-          <tr style="${rowBg}">
-            <td>${medal}</td>
-            <td><strong style="color:#1e293b;">${escapeHtml(item.name)}</strong>${youTag}</td>
-            <td><strong style="color:var(--tb-teal);">${item.scoreFormatted}</strong></td>
-            <td>${item.accuracyFormatted}</td>
-            <td>${item.timeFormatted}</td>
-            <td><span style="background:#e0f2fe; color:#0369a1; font-weight:700; padding:2px 8px; border-radius:12px; font-size:12px;">${item.percentileFormatted}</span></td>
-          </tr>
-        `;
-      }).join('');
-    } catch (err) {
-      console.error('Failed to load leaderboard:', err);
-      tbody.innerHTML = `
-        <tr>
-          <td colspan="6" style="text-align:center; padding:30px; color:#ef4444;">
-            Unable to fetch live rankings. Please try again.
-          </td>
-        </tr>
-      `;
-    }
-  }
-
-  closeLeaderboardModal() {
-    const modal = document.getElementById('leaderboardModal');
     if (modal) modal.style.display = 'none';
   }
 
