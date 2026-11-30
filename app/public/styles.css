@@ -3918,3 +3918,108 @@ body.testbook-theme {
   height: auto;
   vertical-align: middle;
 }
+
+/* Search + View Mode Toggle (Grid / List) */
+.tb-search-view-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tb-view-toggle {
+  display: inline-flex;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.tb-view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-size: 12.5px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.tb-view-btn:hover {
+  color: #0f172a;
+}
+
+.tb-view-btn.active {
+  background: #ffffff;
+  color: var(--tb-teal);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* List View Mode */
+.test-grid.list-view {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.test-grid.list-view .tb-card {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  gap: 18px;
+}
+
+.test-grid.list-view .tb-card .test-card-top {
+  flex: 1;
+  min-width: 0;
+}
+
+.test-grid.list-view .tb-card .test-card-title {
+  font-size: 16px;
+  margin: 6px 0 4px 0;
+}
+
+.test-grid.list-view .tb-card .test-card-desc {
+  margin-bottom: 0;
+  font-size: 12.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.test-grid.list-view .tb-card .tb-card-specs-row {
+  margin: 0;
+  padding: 0;
+  border: none;
+  flex-shrink: 0;
+}
+
+.test-grid.list-view .tb-card .test-card-footer {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+  flex-shrink: 0;
+  width: auto;
+}
+
+@media (max-width: 900px) {
+  .test-grid.list-view .tb-card {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .test-grid.list-view .tb-card .test-card-desc {
+    white-space: normal;
+  }
+  .test-grid.list-view .tb-card .test-card-footer {
+    padding-top: 10px;
+    border-top: 1px solid #f1f5f9;
+  }
+}

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
   <title>Blackhole - SSC CGL Mains 2026 Mock Test Series</title>
-  <link rel="stylesheet" href="styles.css?v=4.1">
+  <link rel="stylesheet" href="styles.css?v=4.2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
@@ -317,7 +317,7 @@
             ✅ Attempted (<span id="catCountAttempted">0</span>)
           </button>
           <button class="tb-cat-tab" id="filterTab_tier2" onclick="app.setTestFilter('tier2')">
-            Full Length Mocks
+            Full Length Mocks (<span id="catCountMocks">10</span>)
           </button>
           <button class="tb-cat-tab" id="filterTab_maths_pyq" onclick="app.setTestFilter('maths_pyq')">
             📐 Maths PYQs (<span id="catCountMathsPyq">53</span>)
@@ -339,12 +339,37 @@
           </button>
         </div>
 
-        <div class="tb-search-box">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input type="text" id="tbSearchInput" placeholder="Search mock tests by name or topic..." oninput="app.handleTestSearch(this.value)">
+        <div class="tb-search-view-controls">
+          <div class="tb-search-box">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="tbSearchInput" placeholder="Search mock tests by name, date, or subject..." oninput="app.handleTestSearch(this.value)">
+          </div>
+
+          <div class="tb-view-toggle" role="group" aria-label="View Mode">
+            <button type="button" class="tb-view-btn active" id="viewModeGridBtn" onclick="app.setTestViewMode('grid')" title="Grid View">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+              <span>Grid</span>
+            </button>
+            <button type="button" class="tb-view-btn" id="viewModeListBtn" onclick="app.setTestViewMode('list')" title="List View">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="8" y1="6" x2="21" y2="6"></line>
+                <line x1="8" y1="12" x2="21" y2="12"></line>
+                <line x1="8" y1="18" x2="21" y2="18"></line>
+                <circle cx="4" cy="6" r="1"></circle>
+                <circle cx="4" cy="12" r="1"></circle>
+                <circle cx="4" cy="18" r="1"></circle>
+              </svg>
+              <span>List</span>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -1296,6 +1321,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=11.2"></script>
+  <script src="app.js?v=11.3"></script>
 </body>
 </html>

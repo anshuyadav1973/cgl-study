@@ -874,6 +874,12 @@ class BlackholeApp {
     this.renderTestCards();
   }
 
+  setTestViewMode(mode) {
+    this.testViewMode = mode === 'list' ? 'list' : 'grid';
+    try { localStorage.setItem('cgl_test_view_mode', this.testViewMode); } catch (e) {}
+    this.renderTestCards();
+  }
+
   handleTestSearch(query) {
     this.testSearchQuery = query;
     this.renderTestCards();
@@ -900,6 +906,13 @@ class BlackholeApp {
     if (!grid) return;
     grid.innerHTML = '';
 
+    const viewMode = this.testViewMode || (localStorage.getItem('cgl_test_view_mode') || 'grid');
+    grid.classList.toggle('list-view', viewMode === 'list');
+    const gridBtn = document.getElementById('viewModeGridBtn');
+    const listBtn = document.getElementById('viewModeListBtn');
+    if (gridBtn) gridBtn.classList.toggle('active', viewMode !== 'list');
+    if (listBtn) listBtn.classList.toggle('active', viewMode === 'list');
+
     const filter = this.testFilter || 'all';
     const query = (this.testSearchQuery || '').toLowerCase().trim();
 
@@ -922,6 +935,7 @@ class BlackholeApp {
     const navCountEl = document.getElementById('navTestCountBadge');
     if (navCountEl) navCountEl.innerText = this.tests.length;
     const setCount = (id, fn) => { const el = document.getElementById(id); if (el) el.innerText = this.tests.filter(fn).length; };
+    setCount('catCountMocks', t => t.category !== 'Shift-Wise PYQ');
     setCount('catCountMathsPyq', t => t.id.startsWith('shift-pyq-'));
     setCount('catCountGsPyq', t => t.id.startsWith('gs-pyq-'));
     setCount('catCountEngPyq', t => t.id.startsWith('eng-pyq-'));
@@ -1025,12 +1039,23 @@ class BlackholeApp {
         </div>
       ` : '';
 
+      let catBadgeHtml = `<span class="tb-badge-tier2-card">TIER-2 FULL MOCK</span>`;
+      if (isFree) {
+        catBadgeHtml = `<span class="tb-badge-free-card">FREE TEST</span>`;
+      } else if (t.id.startsWith('shift-pyq-')) {
+        catBadgeHtml = `<span class="tb-badge-tier2-card" style="background:#eff6ff; color:#1d4ed8;">📐 MATHS PYQ</span>`;
+      } else if (t.id.startsWith('gs-pyq-')) {
+        catBadgeHtml = `<span class="tb-badge-tier2-card" style="background:#ecfdf5; color:#047857;">🌍 GS PYQ</span>`;
+      } else if (t.id.startsWith('eng-pyq-')) {
+        catBadgeHtml = `<span class="tb-badge-tier2-card" style="background:#fdf4ff; color:#a21caf;">📖 ENGLISH PYQ</span>`;
+      } else if (t.id.startsWith('reas-pyq-')) {
+        catBadgeHtml = `<span class="tb-badge-tier2-card" style="background:#fff7ed; color:#c2410c;">🧠 REASONING PYQ</span>`;
+      }
+
       card.innerHTML = `
         <div class="test-card-top">
           <div class="tb-card-badges-row">
-            ${isFree 
-              ? `<span class="tb-badge-free-card">FREE TEST</span>` 
-              : `<span class="tb-badge-tier2-card">TIER-2 FULL MOCK</span>`}
+            ${catBadgeHtml}
             <span class="tb-badge-lang">🌐 English, हिन्दी</span>
             ${isAttempted ? `<span class="tb-badge-attempted">✅ ATTEMPTED${testAttempts.length > 1 ? ` (${testAttempts.length}x)` : ''}</span>` : ''}
             ${hasProgress ? `<span class="tb-badge-in-progress">⏱️ IN PROGRESS</span>` : ''}
