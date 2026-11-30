@@ -1,0 +1,843 @@
+{
+  "id": "shift-pyq-51-2026-10-28-s1",
+  "title": "SSC CGL 2026 (28 Oct 2026, Shift-1) - Maths",
+  "subtitle": "Official 25-Question Shift-Wise PYQ • 28 Oct 2026 Shift-1 (+3/-1 TCS Pattern)",
+  "category": "Shift-Wise PYQ",
+  "durationMinutes": 25,
+  "marksPerQuestion": 3,
+  "negativeMarks": 1,
+  "instructions": [
+    "This quiz contains all 25 official Quantitative Aptitude questions from SSC CGL 2026 (28 Oct 2026, Shift-1).",
+    "Total time allotted is 25 minutes.",
+    "Each correct answer awards +3 marks, and each incorrect answer deducts -1 mark.",
+    "No marks are deducted for unattempted questions.",
+    "Use the Question Palette on the right to navigate between questions."
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q1.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q1_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q1_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q1_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q1_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 2,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q2.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q2_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q2_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q2_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q2_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 3,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q3.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q3_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q3_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q3_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q3_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 4,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q4.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q4_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q4_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q4_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q4_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 5,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q5.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q5_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q5_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q5_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q5_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 6,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q6.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q6_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q6_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q6_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q6_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 7,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q7.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q7_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q7_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q7_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q7_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 8,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q8.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q8_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q8_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q8_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q8_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 9,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q9.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q9_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q9_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q9_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q9_D.jpeg"
+        }
+      ],
+      "correct": "C",
+      "solution": "Official Answer Key: Option (C).",
+      "trick": ""
+    },
+    {
+      "id": 10,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q10.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q10_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q10_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q10_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q10_D.jpeg"
+        }
+      ],
+      "correct": "C",
+      "solution": "Official Answer Key: Option (C).",
+      "trick": ""
+    },
+    {
+      "id": 11,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q11.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q11_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q11_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q11_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q11_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 12,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q12.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q12_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q12_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q12_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q12_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 13,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q13.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q13_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q13_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q13_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q13_D.jpeg"
+        }
+      ],
+      "correct": "D",
+      "solution": "Official Answer Key: Option (D).",
+      "trick": ""
+    },
+    {
+      "id": 14,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q14.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q14_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q14_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q14_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q14_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 15,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q15.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q15_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q15_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q15_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q15_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 16,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q16.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q16_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q16_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q16_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q16_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 17,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q17.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q17_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q17_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q17_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q17_D.jpeg"
+        }
+      ],
+      "correct": "C",
+      "solution": "Official Answer Key: Option (C).",
+      "trick": ""
+    },
+    {
+      "id": 18,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q18.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q18_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q18_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q18_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q18_D.jpeg"
+        }
+      ],
+      "correct": "D",
+      "solution": "Official Answer Key: Option (D).",
+      "trick": ""
+    },
+    {
+      "id": 19,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q19.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q19_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q19_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q19_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q19_D.jpeg"
+        }
+      ],
+      "correct": "C",
+      "solution": "Official Answer Key: Option (C).",
+      "trick": ""
+    },
+    {
+      "id": 20,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q20.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q20_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q20_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q20_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q20_D.jpeg"
+        }
+      ],
+      "correct": "C",
+      "solution": "Official Answer Key: Option (C).",
+      "trick": ""
+    },
+    {
+      "id": 21,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q21.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q21_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q21_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q21_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q21_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 22,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q22.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q22_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q22_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q22_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q22_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 23,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q23.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q23_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q23_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q23_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q23_D.jpeg"
+        }
+      ],
+      "correct": "B",
+      "solution": "Official Answer Key: Option (B).",
+      "trick": ""
+    },
+    {
+      "id": 24,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q24.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q24_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q24_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q24_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q24_D.jpeg"
+        }
+      ],
+      "correct": "A",
+      "solution": "Official Answer Key: Option (A).",
+      "trick": ""
+    },
+    {
+      "id": 25,
+      "topic": "Quantitative Aptitude",
+      "exam": "SSC CGL 2026, 28 Oct 2026, Shift-1",
+      "question_en": "",
+      "question_hi": "",
+      "question_image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q25.jpeg",
+      "options": [
+        {
+          "id": "A",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q25_A.jpeg"
+        },
+        {
+          "id": "B",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q25_B.jpeg"
+        },
+        {
+          "id": "C",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q25_C.jpeg"
+        },
+        {
+          "id": "D",
+          "text": "",
+          "image": "/quiz_assets/shift-pyq-51-2026-10-28-s1/q25_D.jpeg"
+        }
+      ],
+      "correct": "D",
+      "solution": "Official Answer Key: Option (D).",
+      "trick": ""
+    }
+  ]
+}

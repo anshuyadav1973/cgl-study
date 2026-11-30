@@ -3894,3 +3894,27 @@ body.testbook-theme {
     font-size: 10.5px;
   }
 }
+
+/* Shift-Wise PYQ Image Question & Option Styles */
+.q-image-block {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 6px 0;
+  border-radius: 6px;
+}
+
+.opt-image-block {
+  display: inline-block;
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+.opt-image-inline {
+  display: inline-block;
+  max-width: 100%;
+  max-height: 48px;
+  height: auto;
+  vertical-align: middle;
+}

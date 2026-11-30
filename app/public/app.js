@@ -917,6 +917,12 @@ class BlackholeApp {
     });
     const attTabEl = document.getElementById('catCountAttempted');
     if (attTabEl) attTabEl.innerText = attemptedCount;
+    const allTabEl = document.getElementById('catCountAll');
+    if (allTabEl) allTabEl.innerText = this.tests.length;
+    const navCountEl = document.getElementById('navTestCountBadge');
+    if (navCountEl) navCountEl.innerText = this.tests.length;
+    const shiftCountEl = document.getElementById('catCountShiftwise');
+    if (shiftCountEl) shiftCountEl.innerText = this.tests.filter(t => t.category === 'Shift-Wise PYQ').length;
 
     let filteredTests = this.tests.filter((t, idx) => {
       const hasProg = !!this.getActiveTestProgress(t.id);
@@ -930,6 +936,10 @@ class BlackholeApp {
         if (!hasProg) return false;
       } else if (filter === 'attempted') {
         if (!isAttempted) return false;
+      } else if (filter === 'tier2') {
+        if (t.category === 'Shift-Wise PYQ') return false;
+      } else if (filter === 'shiftwise') {
+        if (t.category !== 'Shift-Wise PYQ') return false;
       }
 
       if (query) {
@@ -1407,6 +1417,7 @@ class BlackholeApp {
           index: idx,
           question_en: q.question_en,
           question_hi: q.question_hi,
+          question_image: q.question_image,
           topic: q.topic,
           exam: q.exam,
           options: q.options,
@@ -1879,7 +1890,11 @@ class BlackholeApp {
     const enEl = document.getElementById('qTextEn');
     const hiEl = document.getElementById('qTextHi');
 
-    if (this.language === 'en') {
+    if (q.question_image) {
+      enEl.style.display = 'block';
+      hiEl.style.display = 'none';
+      enEl.innerHTML = `<img src="${q.question_image}" class="q-image-block" alt="Question ${index + 1}">`;
+    } else if (this.language === 'en') {
       enEl.style.display = 'block';
       hiEl.style.display = 'none';
       enEl.innerText = q.question_en || q.question_hi;
@@ -1904,10 +1919,14 @@ class BlackholeApp {
       row.className = `option-row ${isSelected ? 'selected' : ''}`;
       row.onclick = () => this.selectOption(opt.id);
 
+      const optContent = opt.image
+        ? `<img src="${opt.image}" class="opt-image-block" alt="Option ${opt.id}">`
+        : (opt.text || '');
+
       row.innerHTML = `
         <input type="radio" name="testOption" class="opt-radio" ${isSelected ? 'checked' : ''}>
         <span class="opt-letter">(${opt.id})</span>
-        <span class="opt-text">${opt.text}</span>
+        <span class="opt-text">${optContent}</span>
       `;
       optContainer.appendChild(row);
     });
@@ -2083,6 +2102,7 @@ class BlackholeApp {
         index: idx,
         question_en: q.question_en,
         question_hi: q.question_hi,
+        question_image: q.question_image,
         topic: q.topic,
         exam: q.exam,
         options: q.options,
@@ -2322,6 +2342,13 @@ class BlackholeApp {
 
       const correctOptObj = q.options.find(o => o.id === q.correctOption) || {};
       const userOptObj = q.options.find(o => o.id === q.userSelected) || null;
+      const qBodyHtml = q.question_image
+        ? `<img src="${q.question_image}" class="q-image-block" alt="Question ${q.index + 1}">`
+        : `<div class="english-text">${q.question_en || ''}</div><div class="hindi-text">${q.question_hi || ''}</div>`;
+      const userAnsHtml = userOptObj
+        ? `(${userOptObj.id}) ${userOptObj.image ? `<img src="${userOptObj.image}" class="opt-image-inline" alt="Option ${userOptObj.id}">` : (userOptObj.text || '')}`
+        : '<span class="text-muted">Not Attempted</span>';
+      const correctAnsHtml = `(${correctOptObj.id}) ${correctOptObj.image ? `<img src="${correctOptObj.image}" class="opt-image-inline" alt="Option ${correctOptObj.id}">` : (correctOptObj.text || '')}`;
 
       card.innerHTML = `
         <div class="sol-meta">
@@ -2329,12 +2356,11 @@ class BlackholeApp {
           <span class="status-tag ${q.status}">${q.status.toUpperCase()} (${q.marks >= 0 ? '+' + q.marks : q.marks})</span>
         </div>
         <div class="sol-q-body">
-          <div class="english-text">${q.question_en || ''}</div>
-          <div class="hindi-text">${q.question_hi || ''}</div>
+          ${qBodyHtml}
         </div>
         <div class="sol-answers-grid">
-          <div><strong>Your Answer:</strong> ${userOptObj ? `(${userOptObj.id}) ${userOptObj.text}` : '<span class="text-muted">Not Attempted</span>'}</div>
-          <div><strong>Correct Answer:</strong> <span class="text-success">(${correctOptObj.id}) ${correctOptObj.text}</span></div>
+          <div><strong>Your Answer:</strong> ${userAnsHtml}</div>
+          <div><strong>Correct Answer:</strong> <span class="text-success">${correctAnsHtml}</span></div>
           <div><strong>Time Spent:</strong> ${q.timeSpent}s</div>
         </div>
         <div class="sol-explanation-box">
@@ -2900,7 +2926,9 @@ class BlackholeApp {
       const isEn = this.language === 'en';
       const isHi = this.language === 'hi';
       let qText = '';
-      if (isEn) {
+      if (q.question_image) {
+        qText = `<img src="${q.question_image}" class="q-image-block" alt="Question ${idx + 1}">`;
+      } else if (isEn) {
         qText = q.question_en || q.question_hi || '';
       } else if (isHi) {
         qText = q.question_hi || q.question_en || '';
@@ -2910,7 +2938,7 @@ class BlackholeApp {
 
       let optsHtml = '';
       if (q.options && Array.isArray(q.options)) {
-        optsHtml = `<div class="qp-item-options">` + q.options.map(o => `<div><strong>(${o.id})</strong> ${o.text}</div>`).join('') + `</div>`;
+        optsHtml = `<div class="qp-item-options">` + q.options.map(o => `<div><strong>(${o.id})</strong> ${o.image ? `<img src="${o.image}" class="opt-image-inline" alt="Option ${o.id}">` : (o.text || '')}</div>`).join('') + `</div>`;
       }
 
       const userAnsObj = this.userAnswers[idx];
