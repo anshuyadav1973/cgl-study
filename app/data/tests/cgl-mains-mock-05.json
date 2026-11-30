@@ -3,9 +3,9 @@
   "title": "SSC CGL Mains 2026 - Geometry & Mensuration 2D/3D (25 Qs)",
   "subtitle": "High-Yield Geometry Theorems, Circles, Polygons, 2D & 3D Shapes",
   "category": "Geometry & Mensuration",
-  "durationMinutes": 25,
-  "marksPerQuestion": 3,
-  "negativeMarks": 1,
+  "durationMinutes": 15,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.5,
   "instructions": [
     "25 Questions covering Geometry, Polygons, Circles, Tangents, Mensuration 2D & 3D.",
     "Duration: 35 minutes. Marking: +3 for correct, -1 for incorrect."

@@ -1030,7 +1030,7 @@ class BlackholeApp {
         <div class="test-attempted-summary-strip">
           <div class="att-summary-item">
             <span class="att-summary-lbl">Your Best Score:</span>
-            <strong class="att-summary-val">${bestAttempt.score} / ${bestAttempt.maxMarks || 75}</strong>
+            <strong class="att-summary-val">${bestAttempt.score} / ${bestAttempt.maxMarks || 50}</strong>
           </div>
           <div class="att-summary-item">
             <span class="att-summary-lbl">Accuracy:</span>
@@ -1072,25 +1072,19 @@ class BlackholeApp {
           <span class="tb-spec-dot">•</span>
           <span class="tb-spec-item">
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-            <strong>${t.numQuestions * (t.marksPerQuestion || 3)}</strong> Marks
+            <strong>${t.numQuestions * (t.marksPerQuestion || 2)}</strong> Marks
           </span>
           <span class="tb-spec-dot">•</span>
           <span class="tb-spec-item">
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-            <strong>${t.durationMinutes}</strong> Mins
+            <strong>${t.durationMinutes || 15}</strong> Mins
           </span>
         </div>
 
         ${attemptSummaryHtml}
 
-        <div class="tb-card-features">
-          <div class="tb-feat-bullet">✓ Latest 2025-26 TCS Tier-2 Pattern</div>
-          <div class="tb-feat-bullet">✓ Step-by-Step Bilingual Solution & 15s Speed Trick</div>
-          <div class="tb-feat-bullet">✓ Live All India Rank & Topic-wise Percentile</div>
-        </div>
-
         <div class="test-card-actions tb-card-footer">
-          <span class="test-past-score">${isAttempted ? `<strong style="color:#15803d;">✓ Completed (${testAttempts.length} Attempt${testAttempts.length > 1 ? 's' : ''})</strong>` : '+3.0 Correct / -1.0 Wrong'}</span>
+          <span class="test-past-score">${isAttempted ? `<strong style="color:#15803d;">✓ Completed (${testAttempts.length} Attempt${testAttempts.length > 1 ? 's' : ''})</strong>` : `+${(t.marksPerQuestion || 2).toFixed(1)} Correct / -${(t.negativeMarks ?? 0.5)} Wrong`}</span>
           ${actionHtml}
         </div>
       `;
@@ -1795,7 +1789,7 @@ class BlackholeApp {
     document.getElementById('instTestSubtitle').innerText = this.currentTest.subtitle || '';
     document.getElementById('instTotalQuestions').innerText = this.currentTest.questions.length;
     document.getElementById('instDuration').innerText = `${this.currentTest.durationMinutes} Mins`;
-    document.getElementById('instMaxMarks').innerText = `${this.currentTest.questions.length * (this.currentTest.marksPerQuestion || 3)} Marks`;
+    document.getElementById('instMaxMarks').innerText = `${this.currentTest.questions.length * (this.currentTest.marksPerQuestion || 2)} Marks`;
   }
 
   startTest() {
@@ -2101,8 +2095,8 @@ class BlackholeApp {
     }
 
     let score = 0, correctCount = 0, incorrectCount = 0, attemptedCount = 0, unattemptedCount = 0;
-    const marksPerQ = this.currentTest.marksPerQuestion || 3;
-    const negMarks = this.currentTest.negativeMarks || 1;
+    const marksPerQ = this.currentTest.marksPerQuestion || 2;
+    const negMarks = this.currentTest.negativeMarks ?? 0.5;
     const totalQ = this.currentTest.questions.length;
     const maxMarks = totalQ * marksPerQ;
 

@@ -3,9 +3,9 @@
   "title": "SSC CGL Mains 2026 - All-India Grand Mock Test #10",
   "subtitle": "25 Curated High-Difficulty Tier-2 Questions Across All 31 Chapters",
   "category": "Full Length Mock",
-  "durationMinutes": 25,
-  "marksPerQuestion": 3,
-  "negativeMarks": 1,
+  "durationMinutes": 15,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.5,
   "instructions": [
     "Full Tier-2 pattern 25 questions with balanced distribution across Arithmetic, Algebra, Geometry, Mensuration & Modern Math."
   ],

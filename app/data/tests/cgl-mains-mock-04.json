@@ -3,9 +3,9 @@
   "title": "SSC CGL Mains 2026 - Algebra, Number System & Modern Math #04",
   "subtitle": "25 Questions covering Number System, Algebra, LCM/HCF, Statistics & Probability",
   "category": "Algebra & Number System",
-  "durationMinutes": 25,
-  "marksPerQuestion": 3,
-  "negativeMarks": 1,
+  "durationMinutes": 15,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.5,
   "instructions": [
     "25 Questions covering Number System, Algebra, Surds & Indices, Simplification, Statistics & Probability.",
     "Duration: 30 minutes. Marking: +3 for correct, -1 for incorrect.",

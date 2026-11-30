@@ -3,13 +3,13 @@
   "title": "SSC CGL Mains 2026 - Maths Full Mock Test #01",
   "subtitle": "Latest 2025-26 PYQs Chapterwise Selection (Mixed Tier-2 Pattern)",
   "category": "Full Length Mock",
-  "durationMinutes": 25,
-  "marksPerQuestion": 3,
-  "negativeMarks": 1,
+  "durationMinutes": 15,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.5,
   "instructions": [
     "This test consists of 25 questions based on the latest SSC CGL Mains 2025-26 pattern.",
-    "Total time allotted is 35 minutes.",
-    "Each correct answer awards +3 marks, and each incorrect answer deducts -1 mark.",
+    "Total time allotted is 15 minutes.",
+    "Each correct answer awards +2 marks, and each incorrect answer deducts -0.5 marks (Maximum Marks: 50).",
     "No marks are deducted for unattempted questions.",
     "Use the Question Palette on the right to navigate between questions.",
     "You can mark questions for review and toggle between English and Hindi anytime."

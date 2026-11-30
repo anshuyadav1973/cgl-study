@@ -3,9 +3,9 @@
   "title": "SSC CGL Mains 2026 - Commercial Maths: Profit/Loss & SI/CI (25 Qs)",
   "subtitle": "Successive Discounts, Dishonest Dealer, Installments, Half-yearly Compounding",
   "category": "Commercial Maths",
-  "durationMinutes": 25,
-  "marksPerQuestion": 3,
-  "negativeMarks": 1,
+  "durationMinutes": 15,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.5,
   "instructions": [
     "25 Questions covering Profit & Loss, Successive Discounts, Simple Interest & Compound Interest.",
     "Tier-2 Marking: +3 correct, -1 wrong."

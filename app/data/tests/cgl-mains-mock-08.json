@@ -3,9 +3,9 @@
   "title": "SSC CGL Mains 2026 - Speed, Time, Work & Motion Mastery (25 Qs)",
   "subtitle": "Time & Work, Pipes & Cisterns, TSD, Trains, Boats & Streams, Circular Tracks & Races",
   "category": "Time & Motion",
-  "durationMinutes": 25,
-  "marksPerQuestion": 3,
-  "negativeMarks": 1,
+  "durationMinutes": 15,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.5,
   "instructions": [
     "25 Questions covering Time & Work, Pipes, Speed & Distance, Trains, Boats & Races.",
     "Tier-2 Marking: +3 correct, -1 wrong."

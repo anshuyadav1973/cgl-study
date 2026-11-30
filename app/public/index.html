@@ -50,7 +50,7 @@
           <polyline points="12 6 12 12 16 14"></polyline>
         </svg>
         <span class="timer-label">Time Left:</span>
-        <span class="timer-digits" id="timerDisplay">25:00</span>
+        <span class="timer-digits" id="timerDisplay">15:00</span>
       </div>
     </div>
 
@@ -217,8 +217,8 @@
           <div class="tb-hero-highlights">
             <div class="tb-hh-item"><span class="icon">📝</span> <strong>10</strong> Full Length Mocks</div>
             <div class="tb-hh-item"><span class="icon">⚡</span> <strong>1</strong> Free Tier-2 Mock</div>
-            <div class="tb-hh-item"><span class="icon">⏱️</span> <strong>25 Mins</strong> TCS Server Clock</div>
-            <div class="tb-hh-item"><span class="icon">🎯</span> <strong>+3.0 / -1.0</strong> Real Marking</div>
+            <div class="tb-hh-item"><span class="icon">⏱️</span> <strong>15 Mins</strong> Server Clock</div>
+            <div class="tb-hh-item"><span class="icon">🎯</span> <strong>+2.0 / -0.5</strong> Real Marking</div>
             <div class="tb-hh-item"><span class="icon">🌐</span> <strong>Bilingual</strong> English & हिन्दी</div>
             <div class="tb-hh-item"><span class="icon">💡</span> <strong>Dual-Method</strong> Solutions</div>
             <div class="tb-hh-item"><span class="icon">📊</span> <strong>Topic</strong> Diagnostics</div>
@@ -420,15 +420,15 @@
           </div>
           <div class="meta-item">
             <span class="label">Duration</span>
-            <span class="val" id="instDuration">25 Mins</span>
+            <span class="val" id="instDuration">15 Mins</span>
           </div>
           <div class="meta-item">
             <span class="label">Maximum Marks</span>
-            <span class="val" id="instMaxMarks">75 Marks</span>
+            <span class="val" id="instMaxMarks">50 Marks</span>
           </div>
           <div class="meta-item">
             <span class="label">Marking Scheme</span>
-            <span class="val text-success">+3 for Correct, -1 for Wrong</span>
+            <span class="val text-success">+2 for Correct, -0.5 for Wrong</span>
           </div>
         </div>
 
@@ -454,8 +454,8 @@
               <span>🎯</span> 2. Scoring & Negative Marking Scheme / अंकन योजना
             </h4>
             <ul style="padding-left:20px; font-size:13px; color:#475569; line-height:1.6;">
-              <li><strong>Correct Response:</strong> <strong>+3.0 marks</strong> awarded for each correct answer.</li>
-              <li><strong>Incorrect Response (Negative Penalty):</strong> <strong>-1.0 mark</strong> deducted for every wrong answer (standard 33.33% TCS negative marking).</li>
+              <li><strong>Correct Response:</strong> <strong>+2.0 marks</strong> awarded for each correct answer.</li>
+              <li><strong>Incorrect Response (Negative Penalty):</strong> <strong>-0.5 marks</strong> deducted for every wrong answer (25% negative marking).</li>
               <li><strong>Unattempted Questions:</strong> <strong>0.0 marks</strong> (zero penalty for questions left blank).</li>
             </ul>
           </div>
@@ -511,7 +511,7 @@
           <button class="btn-palette-toggle-mobile" id="btnTogglePaletteMobile" onclick="app.toggleMobilePalette()" title="View Question Palette">
             <span>📋</span> Palette (<span id="paletteAnsweredMobileCount">0</span>/25)
           </button>
-          <span class="marks-pill"><strong class="plus">+3.0</strong> <span class="minus">-1.0</span></span>
+          <span class="marks-pill"><strong class="plus">+2.0</strong> <span class="minus">-0.5</span></span>
         </div>
       </div>
 
@@ -633,14 +633,14 @@
             <div class="metric-icon correct">✅</div>
             <div class="metric-data">
               <span class="m-val" id="resCorrect">0</span>
-              <span class="m-lbl">Correct (+3 each)</span>
+              <span class="m-lbl">Correct (+2 each)</span>
             </div>
           </div>
           <div class="metric-card">
             <div class="metric-icon incorrect">❌</div>
             <div class="metric-data">
               <span class="m-val" id="resIncorrect">0</span>
-              <span class="m-lbl">Incorrect (-1 each)</span>
+              <span class="m-lbl">Incorrect (-0.5 each)</span>
             </div>
           </div>
           <div class="metric-card">
@@ -1242,9 +1242,9 @@
       <div class="modal-body" style="padding: 20px; overflow-y:auto; max-height:70vh; font-size:13.5px; line-height:1.6; color:#334155;">
         <h4 style="color:#0f172a; margin-top:0;">General Instructions (सामान्य निर्देश):</h4>
         <ol style="padding-left:20px; margin-bottom:18px;">
-          <li>Total duration of this mock test is <strong>25 minutes</strong>. The countdown clock in the top right header displays remaining time.</li>
-          <li>The test comprises <strong>25 Multiple Choice Questions</strong> adhering strictly to SSC CGL Mains 2026 TCS pattern.</li>
-          <li><strong>Marking Scheme:</strong> Each correct response awards <strong>+3 Marks</strong>. Each wrong response deducts <strong>-1 Mark</strong> (1/3rd negative marking). Unattempted questions carry zero penalty.</li>
+          <li>Total duration of this mock test is <strong>15 minutes</strong>. The countdown clock in the top right header displays remaining time.</li>
+          <li>The test comprises <strong>25 Multiple Choice Questions</strong> (Maximum Marks: <strong>50</strong>).</li>
+          <li><strong>Marking Scheme:</strong> Each correct response awards <strong>+2 Marks</strong>. Each wrong response deducts <strong>-0.5 Marks</strong>. Unattempted questions carry zero penalty.</li>
         </ol>
 
         <h4 style="color:#0f172a;">Question Palette Symbols & Legend:</h4>
@@ -1321,6 +1321,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=11.3"></script>
+  <script src="app.js?v=11.4"></script>
 </body>
 </html>

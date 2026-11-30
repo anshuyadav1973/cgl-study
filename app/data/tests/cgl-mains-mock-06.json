@@ -3,9 +3,9 @@
   "title": "SSC CGL Mains 2026 - Trigonometry & Height-Distance (25 Qs)",
   "subtitle": "Identities, Minima/Maxima, Inverse properties & Angle Elevations",
   "category": "Trigonometry",
-  "durationMinutes": 25,
-  "marksPerQuestion": 3,
-  "negativeMarks": 1,
+  "durationMinutes": 15,
+  "marksPerQuestion": 2,
+  "negativeMarks": 0.5,
   "instructions": [
     "25 Questions on Trigonometric Identities, Heights & Distances, and Radians.",
     "Duration: 35 minutes."
