@@ -921,8 +921,11 @@ class BlackholeApp {
     if (allTabEl) allTabEl.innerText = this.tests.length;
     const navCountEl = document.getElementById('navTestCountBadge');
     if (navCountEl) navCountEl.innerText = this.tests.length;
-    const shiftCountEl = document.getElementById('catCountShiftwise');
-    if (shiftCountEl) shiftCountEl.innerText = this.tests.filter(t => t.category === 'Shift-Wise PYQ').length;
+    const setCount = (id, fn) => { const el = document.getElementById(id); if (el) el.innerText = this.tests.filter(fn).length; };
+    setCount('catCountMathsPyq', t => t.id.startsWith('shift-pyq-'));
+    setCount('catCountGsPyq', t => t.id.startsWith('gs-pyq-'));
+    setCount('catCountEngPyq', t => t.id.startsWith('eng-pyq-'));
+    setCount('catCountReasPyq', t => t.id.startsWith('reas-pyq-'));
 
     let filteredTests = this.tests.filter((t, idx) => {
       const hasProg = !!this.getActiveTestProgress(t.id);
@@ -938,6 +941,14 @@ class BlackholeApp {
         if (!isAttempted) return false;
       } else if (filter === 'tier2') {
         if (t.category === 'Shift-Wise PYQ') return false;
+      } else if (filter === 'maths_pyq') {
+        if (!t.id.startsWith('shift-pyq-')) return false;
+      } else if (filter === 'gs_pyq') {
+        if (!t.id.startsWith('gs-pyq-')) return false;
+      } else if (filter === 'eng_pyq') {
+        if (!t.id.startsWith('eng-pyq-')) return false;
+      } else if (filter === 'reas_pyq') {
+        if (!t.id.startsWith('reas-pyq-')) return false;
       } else if (filter === 'shiftwise') {
         if (t.category !== 'Shift-Wise PYQ') return false;
       }
